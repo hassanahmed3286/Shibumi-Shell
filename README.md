@@ -150,3 +150,10 @@ dependencies remain installed because they may be shared with other software.
 
 [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) ·
 [MIT License](LICENSE)
+
+---
+
+## Credits
+
+This repository is a copy of [**HANCORE-linux/Shibumi-Shell**](https://github.com/HANCORE-linux/Shibumi-Shell), shared by [hassanahmed3286](https://github.com/hassanahmed3286) as part of the **VOIDLINE** portfolio.
+All original work © HANCORE, released under the MIT License — see `LICENSE`. The full original commit history is kept.
